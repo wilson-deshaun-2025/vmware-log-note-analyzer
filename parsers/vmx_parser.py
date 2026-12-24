@@ -1,5 +1,4 @@
-@"
-from pathlib import Path
+﻿from pathlib import Path
 
 
 def parse_vmx(vmx_path: Path) -> dict:
@@ -33,4 +32,3 @@ def summarize_vm(vmx_path: Path) -> dict:
         "nics": nics,
         "path": str(vmx_path.parent),
     }
-"@ | Set-Content -Path "parsers\vmx_parser.py" -Encoding UTF8
