@@ -1,0 +1,6 @@
+﻿2026-12-24T14:00:01.102Z In(05) vmx - Log for VMware Workstation pid=10420 version=17.6.0
+2026-12-24T14:00:02.415Z In(05) vmx - DICT displayName = "LAB-DC01"
+2026-12-24T14:01:12.889Z Wa(03) vmx - WARNING: Virtual network adapter ethernet0 disconnected during host sleep.
+2026-12-24T14:01:15.104Z Wa(03) vmx - WARNING: Virtual network adapter ethernet0 disconnected during host sleep.
+2026-12-24T14:05:44.521Z Er(02) vmx - ERROR: Failed to sync guest clock with host hypervisor.
+2026-12-24T14:30:00.000Z In(05) vmx - VMX has left the building: 0.

@@ -1,4 +1,4 @@
-from pathlib import Path
+﻿from pathlib import Path
 import re
 
 # Matches VMware ISO-8601 timestamps at the start of a log line
@@ -28,7 +28,7 @@ def parse_vmware_log(vm_dir: Path, max_alerts: int = 25) -> dict:
     result["log_found"] = True
     seen_messages = set()
 
-    with log_path.open("r", encoding="utf-8", errors="ignore") as f:
+    with log_path.open("r", encoding="utf-8-sig", errors="ignore") as f:
         for line in f:
             line = line.strip()
             if not line:
@@ -50,3 +50,4 @@ def parse_vmware_log(vm_dir: Path, max_alerts: int = 25) -> dict:
                     result["alerts"].append(line)
 
     return result
+
